@@ -1,7 +1,13 @@
 .venv/
-.env
 __pycache__/
+*.pyc
+
+.env
+
+data/authorized/
 events/
 logs/
-*.db
+
 .DS_Store
+
+.vscode/
